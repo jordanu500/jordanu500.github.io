@@ -5,9 +5,9 @@
 
 /* 2. Your palette: replace these with your Adobe Color hex codes. */
 :root {
-    --background: #0b0c8f;   /* the page */
+    --background: #9999ff;   /* the page */
     --text:       #ffffff;   /* writing */
-    --accent:     #f6d34c;   /* headings, links, etc. */
+    --accent:     #ffffff;   /* headings, links, etc. */
 
     --heading-font: "Merriweather", sans-serif;  /* REPLACE: your heading font, from Google Fonts */
     --body-font:    "Lexend", sans-serif;      /* your body font, from Google Fonts */
@@ -15,7 +15,7 @@
 
 /* 3. Below here, use the names: no hex codes, no font names. */
 body {
-    max-width: 800px;  /* a readable line length */
+    max-width: 1200px;  /* a readable line length */
     margin: auto;      /* centred in the window */
     padding: 20px;     /* never touching the edges */
     background-color: var(--background);
@@ -29,7 +29,12 @@ h1, h2, h3, h4 {
 }
 
 h1 {
-    font-size: 40px;
+    font-size: 60px;
+}
+
+p {
+    font-size: 25px;
+
 }
 
 a {
@@ -43,4 +48,9 @@ a:hover {
 img {
     max-width: 100%;   /* photos shrink to fit the page */
 }
+
+h2 {
+    font-size: 40px;
+}
+
 
